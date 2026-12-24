@@ -15,7 +15,7 @@
 //          max_slippage_bps = 0 so the buy only fills if the price did
 //          not run away during the 2-slot latency (a free limit order).
 //   exit   take profit at +15% over the decision price, or after holding
-//          95 slots, whichever first; sells also use 0 slippage so a sell
+//          90 slots, whichever first; sells also use 0 slippage so a sell
 //          only fills into strength and is retried next batch otherwise.
 //   filler the guardrail needs a >= 0.01 SOL round trip on >= 20 coins and
 //          the main signal alone may not reach that in 6 hours, so until
@@ -42,7 +42,9 @@ const SIZE_FRACTION_OF_REAL = 0.0095;
 const SIZE_CAP_SOL = 0.8;
 const SIZE_MIN_SOL = 0.02;
 const TAKE_PROFIT = 1.15;
-const HOLD_SLOTS = 95;
+// 90 slots: in the dev-window simulation the 90-slot hold was the only
+// hold length whose four 6-hour quarters were all positive.
+const HOLD_SLOTS = 90;
 
 // filler round trips for the distinct-coins guardrail
 const FILLER_TARGET_DISTINCT = 24;

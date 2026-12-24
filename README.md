@@ -14,7 +14,7 @@ Strategy: buy the dip near the peak. When a deep curve (real reserve
 absorbed at least 2 SOL of net outflow over 50 slots, buy 0.95% of its
 real reserve with 0 bps slippage tolerance, so the order only fills if
 the price did not run during the 2-slot latency. Exit at +15% or after
-95 slots, sells also at 0 bps so they only fill into strength. Tiny
+90 slots, sells also at 0 bps so they only fill into strength. Tiny
 filler round trips keep the 20-coin guardrail satisfied. Paper money
 only; no network, no randomness, no clock.
 
